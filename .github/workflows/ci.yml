@@ -67,7 +67,7 @@ jobs:
           fetch-depth: 0
 
       - name: Run Nox
-        uses: nox-hq/nox@2161a915a082b65d3bb65a0d26b37c638f6a71f6 # v1.70.0
+        uses: nox-hq/nox@866635a6e72169706a24f5b0f9017fc892d91b9c # v1.71.0
         with:
           path: .
           format: sarif,json
@@ -75,7 +75,7 @@ jobs:
           fail-on-findings: 'false'
 
       - name: Upload SARIF
-        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+        uses: github/codeql-action/upload-sarif@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
         if: always()
         with:
           sarif_file: nox-results/results.sarif
@@ -104,7 +104,7 @@ jobs:
           fetch-depth: 0
 
       - name: Run Nox (changed files only)
-        uses: nox-hq/nox@2161a915a082b65d3bb65a0d26b37c638f6a71f6 # v1.70.0
+        uses: nox-hq/nox@866635a6e72169706a24f5b0f9017fc892d91b9c # v1.71.0
         with:
           path: .
           format: sarif,json
@@ -114,7 +114,7 @@ jobs:
           changed-since: origin/${{ github.base_ref }}
 
       - name: Upload SARIF (PR-scoped)
-        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+        uses: github/codeql-action/upload-sarif@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
         if: always()
         with:
           sarif_file: nox-pr/results.sarif
