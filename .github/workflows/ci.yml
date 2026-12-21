@@ -67,7 +67,7 @@ jobs:
           fetch-depth: 0
 
       - name: Run Nox
-        uses: nox-hq/nox@866635a6e72169706a24f5b0f9017fc892d91b9c # v1.71.0
+        uses: nox-hq/nox@652c82f8b78e1e30653fdbf60db50575a8b0afa6 # v1.72.1
         with:
           path: .
           format: sarif,json
@@ -104,7 +104,7 @@ jobs:
           fetch-depth: 0
 
       - name: Run Nox (changed files only)
-        uses: nox-hq/nox@866635a6e72169706a24f5b0f9017fc892d91b9c # v1.71.0
+        uses: nox-hq/nox@652c82f8b78e1e30653fdbf60db50575a8b0afa6 # v1.72.1
         with:
           path: .
           format: sarif,json

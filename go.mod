@@ -2,7 +2,7 @@ module github.com/nox-hq/nox-plugin-ai-eval
 
 go 1.27.5
 
-require github.com/nox-hq/nox v1.71.0
+require github.com/nox-hq/nox v1.72.1
 
 require (
 	golang.org/x/net v0.64.0 // indirect
