@@ -2,8 +2,8 @@ github.com/golang/protobuf v1.5.4 h1:i7eJL8qZTpSEXOPTxNKhASYpMn+8e5Q6AdndVa1dWek
 github.com/golang/protobuf v1.5.4/go.mod h1:lnTiLA8Wa4RWRcIUkrtSVa5nRhsEGBg48fD6rSs7xps=
 github.com/google/go-cmp v0.7.0 h1:wk8382ETsv4JYUZwIsn6YpYiWiBsYLSJiTsyBybVuN8=
 github.com/google/go-cmp v0.7.0/go.mod h1:pXiqmnSA92OHEEa9HXL2W4E7lf9JzCmGVUdgjX3N/iU=
-github.com/nox-hq/nox v1.71.0 h1:YXDj+IRa3lhhTLNEw4l3c6Mo9iZ+MNx1heDF68cvVDg=
-github.com/nox-hq/nox v1.71.0/go.mod h1:kfWGv9XLWp7Wy+N7eK4I2cin4RfGgOjEP3xCp8NjTg4=
+github.com/nox-hq/nox v1.72.1 h1:H+XG7L3Q2chIHCwXN4aERG35sKGCo1m2wQCyjO58JFY=
+github.com/nox-hq/nox v1.72.1/go.mod h1:CFCfRagTXXyIuug9hXJBVTYSPwkxRcXSWihPt/zX3uY=
 golang.org/x/net v0.64.0 h1:53ifrhEzp+ONK30skBCpjs0ucZyn/eIpWUhqQQjrFNM=
 golang.org/x/net v0.64.0/go.mod h1:gOcQcV4PHo2QhD63hJ2d6hB5KrznRWNqYXmFsfIVSWc=
 golang.org/x/sys v0.50.0 h1:dkKZEFTEKaLr1sjhs0WiKqoi8Jj5nHbS3Njmx1UoMJs=
